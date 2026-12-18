@@ -167,16 +167,6 @@ IP-Symcon ab 7.0 mit PHP/cURL. Verwendet die AWTRIX-NG-API v1: `GET /api/v1/audi
 
 Eigenständige Integration; kein offizielles Modul von Symcon, Ulanzi oder Blueforcer. Keine Firmware, fremden Icons oder Zugangsdaten enthalten.
 
-## Entwicklung unterstützen
-
-Wenn du die Weiterentwicklung unterstützen möchtest, kannst du das gerne tun:
-
-[![Spenden mit PayPal](imgs/paypal_logo.png)](https://paypal.me/pesensie)
-
-![QR-Code zur PayPal-Spende](imgs/paypal_qr.png)
-
-☕ Vielen Dank für deine Unterstützung!
-
 Bei globalen `AWNG_`-Aufrufen alle Parameter angeben: Symcon übernimmt PHP-Standardwerte nicht in die erzeugten Funktionen. Für reine Wertupdates `AWNG_UpdateDisplays(12345)` verwenden.
 
 ## Kompakte Konfigurationsübersicht
@@ -184,3 +174,20 @@ Bei globalen `AWNG_`-Aufrufen alle Parameter angeben: Symcon übernimmt PHP-Stan
 Die Anzeigenliste zeigt Aktiv, Kennung, Inhalt, Quelle/Text, Icon und Dauer. Quelle/Text enthält den Variablennamen, den Laufschrifttext oder das Countdown-Enddatum und wird nach Übernahme aktualisiert. Alle weiteren Einstellungen bleiben über das Zahnrad erreichbar und werden weiterhin gespeichert.
 
 Die häufigen Aktionen Anzeigen jetzt senden, Verbindung testen und Testnachricht stehen nebeneinander. Weitere Knöpfe sind unter Icons laden und verwalten, Übergänge laden sowie Töne laden und testen gruppiert. Hinweise stehen unter Hilfe zur Einrichtung.
+
+## ❤️ Unterstützung
+
+Wenn dir dieses Projekt hilft, kannst du [die Weiterentwicklung über PayPal unterstützen](https://paypal.me/pesensie).
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://paypal.me/pesensie"><img src="imgs/paypal_logo.png" alt="Mit PayPal spenden" width="360"></a>
+    </td>
+    <td align="center">
+      <a href="https://paypal.me/pesensie"><img src="imgs/paypal_qr.png" alt="QR-Code zu PayPal.Me für @pesensie" width="132"></a>
+    </td>
+  </tr>
+</table>
+
+> ☕ Vielen Dank für deine Unterstützung!
